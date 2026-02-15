@@ -1,0 +1,8 @@
+{
+  "name": "Green Heights Educational Institute",
+  "description": "A comprehensive web application for Green Heights Educational Institute (GHEI) in Apra, Kasoa - Ghana, featuring school details, academic pathways, admissions information, and an AI-powered assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
